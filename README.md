@@ -8,9 +8,9 @@ Lê Văn Thành, Nguyễn Tư Dũng
 ## Công thức sử dụng
 
 Công thức tổng quát:
-\[
-A=U\Sigma V^T
-\]
+$$
+A = U\Sigma V^T
+$$
 
 Trong đó:
 
@@ -20,9 +20,9 @@ Trong đó:
 \(V^T\) : Chuyển vị của ma trận chứa các vector suy biến phải
 
 ma trận nghịch đảo của Q chính bằng ma trận trực giao của chính nó:
-\[
+$$
 Q^{-1}=Q^T
-\]
+$$
 
 #### Hình minh họa
 ![Hình minh họa](docs/svd.png)
