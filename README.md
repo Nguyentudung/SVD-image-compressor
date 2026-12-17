@@ -7,6 +7,23 @@ Lê Văn Thành, Nguyễn Tư Dũng
 
 ## Công thức sử dụng
 
+Công thức tổng quát:
+\[
+A=U\Sigma V^T
+\]
+
+Trong đó:
+
+\(A\) : Ma trận ban đầu
+\(U\) : Ma trận chứa các vector suy biến trái
+\(\Sigma\) : Ma trận đường chéo chứa các giá trị suy biến
+\(V^T\) : Chuyển vị của ma trận chứa các vector suy biến phải
+
+ma trận nghịch đảo của Q chính bằng ma trận trực giao của chính nó:
+\[
+Q^{-1}=Q^T
+\]
+
 Laplace expansion
 
 ## Tài liệu tham khảo
