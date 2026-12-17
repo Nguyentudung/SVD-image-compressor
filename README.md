@@ -24,12 +24,15 @@ ma trận nghịch đảo của Q chính bằng ma trận trực giao của chí
 Q^{-1}=Q^T
 \]
 
-Laplace expansion
+#### Hình minh họa
+![Hình minh họa](docs/svd.png)
 
 ## Tài liệu tham khảo
 
 https://machinelearningcoban.com/2017/06/07/svd/
 
 ## Nguồn ảnh mẫu
+
+https://machinelearningcoban.com/2017/06/07/svd/
 
 https://www.pexels.com/vi-vn/anh/thanh-ph-m-c-newyork-ki-n-truc-12303603/
