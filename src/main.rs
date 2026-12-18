@@ -1,66 +1,36 @@
-use std::fs::File;
-use std::io::{BufRead, BufReader};
 use std::path::Path;
+
+mod matrix_rank;
+mod parse_pgm;
 
 fn main() {
     let _path = Path::new("img/sample.pgm");
-    let image_infor = File::open(_path)
-        .unwrap_or_else(|err| panic!("Không tìm thấy file ở {}: {err}", _path.display()));
-    let reader = BufReader::new(image_infor);
-    let mut lines = reader.lines();
+    let content = parse_pgm::pgm_p2(_path);
+    let pixels_data: Vec<u8> = content.0;
+    let width = content.1;
+    let height = content.2;
 
-    let mut index = 1;
-    let mut width = 0;
-    let mut height = 0;
-    for line in lines.by_ref() {
-        let line = line.unwrap();
+    let mut matrix: Vec<Vec<u8>> = Vec::new();
 
-        if index == 2 {
-            let mut dimensions = line.split_whitespace();
-
-            width = dimensions.next().unwrap().parse().unwrap();
-            height = dimensions.next().unwrap().parse().unwrap();
-
-            break;
-        }
-        index += 1;
-    }
-
-    // debug
-    println!("{} {}", width, height);
-    // end debug
-
-    let pixels_data: Vec<u32> = lines
-        .skip(1)
-        .flat_map(|line| {
-            line.unwrap()
-                .split_whitespace()
-                .map(|value| value.parse::<u32>().unwrap())
-                .collect::<Vec<u32>>()
-        })
-        .collect();
-
-    // debug
-    println!("{:?}", pixels_data);
-    // end debug
-
-    let mut matrix: Vec<Vec<u32>> = Vec::new();
-
-    let mut start = 0;
-    let mut end = width;
+    let step = width as usize;
+    let mut start: usize = 0;
+    let mut end: usize = step;
 
     for _ in 0..height {
         let matrix_tmp = pixels_data[start..end].to_vec();
 
         matrix.push(matrix_tmp);
 
-        start += width;
-        end += width;
+        start += step;
+        end += step;
     }
 
+    // giải phóng dữ liệu biến trung gian
+    drop(pixels_data);
+
     // debug
-    for i in 0..height {
-        println!("{:?}\n", matrix[i]);
+    for row in &matrix {
+        println!("{:?}\n", row);
     }
     // end debug
 }
