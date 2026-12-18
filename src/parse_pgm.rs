@@ -1,15 +1,15 @@
 use std::io::{BufRead, BufReader};
 use std::{fs::File, path::Path};
 
-pub fn pgm_p2(_path: &Path) -> (Vec<u8>, u32, u32) {
+pub fn pgm_p2(_path: &Path) -> (Vec<u8>, usize, usize) {
     let image_infor = File::open(_path)
         .unwrap_or_else(|err| panic!("Không tìm thấy file ở {}: {err}", _path.display()));
     let reader = BufReader::new(image_infor);
     let mut lines = reader.lines();
 
     let mut index = 1;
-    let mut width = 0;
-    let mut height = 0;
+    let mut width: usize = 0;
+    let mut height: usize = 0;
     for line in lines.by_ref() {
         let line = line.unwrap();
 
@@ -25,7 +25,7 @@ pub fn pgm_p2(_path: &Path) -> (Vec<u8>, u32, u32) {
     }
 
     // debug
-    println!("{} {}", width, height);
+    // println!("{} {}", width, height);
     // end debug
 
     let pixels_data: Vec<u8> = lines

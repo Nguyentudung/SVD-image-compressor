@@ -1,5 +1,6 @@
 use std::path::Path;
 
+mod gram_matrix;
 mod matrix_rank;
 mod parse_pgm;
 
@@ -12,25 +13,32 @@ fn main() {
 
     let mut matrix: Vec<Vec<u8>> = Vec::new();
 
-    let step = width as usize;
     let mut start: usize = 0;
-    let mut end: usize = step;
+    let mut end: usize = width;
 
     for _ in 0..height {
         let matrix_tmp = pixels_data[start..end].to_vec();
 
         matrix.push(matrix_tmp);
 
-        start += step;
-        end += step;
+        start += width;
+        end += width;
     }
 
     // giải phóng dữ liệu biến trung gian
     drop(pixels_data);
 
     // debug
-    for row in &matrix {
+    // for row in &matrix {
+    //     println!("{:?}\n", row);
+    // }
+    // end debug
+
+    let gram_matrix = gram_matrix::gram_matrix(matrix, height, width);
+
+    // debug
+    for row in &gram_matrix {
         println!("{:?}\n", row);
     }
-    // end debug
+    // end degug
 }
