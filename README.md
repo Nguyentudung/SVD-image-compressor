@@ -4,7 +4,7 @@ Dự án nén ảnh bằng phương pháp SVD.
 
 ## Tác giả
 
-Lê Văn Thành, Nguyễn Tư Dũng
+...
 
 ## Công thức sử dụng
 
@@ -73,6 +73,8 @@ Với ma trận $A$ gốc kích thước $m \times n$, khi tính ma trận Gram:
 - Nếu $m > n$, chọn ma trận Gram = $A^TA$ (kích thước $n \times n$).
 
 **Lý do**: $AA^T$ có kích thước $m \times m$, còn $A^TA$ có kích thước $n \times n$. Chọn ma trận có số chiều nhỏ hơn sẽ giảm khối lượng tính toán trị riêng sau này.
+
+phương pháp lăp Jacobi
 
 ## Tài liệu tham khảo
 
