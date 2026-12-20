@@ -4,7 +4,7 @@ Dự án nén ảnh bằng phương pháp SVD.
 
 ## Tác giả
 
-...
+Nguyễn Tư Dũng, Lê Văn Thành
 
 ## Công thức sử dụng
 
@@ -74,13 +74,14 @@ Với ma trận $A$ gốc kích thước $m \times n$, khi tính ma trận Gram:
 
 **Lý do**: $AA^T$ có kích thước $m \times m$, còn $A^TA$ có kích thước $n \times n$. Chọn ma trận có số chiều nhỏ hơn sẽ giảm khối lượng tính toán trị riêng sau này.
 
-phương pháp lăp Jacobi
+[phương pháp lăp Jacobi](https://en.wikipedia.org/wiki/Jacobi_method)
 
 ## Tài liệu tham khảo
 
 - https://machinelearningcoban.com/2017/06/07/svd/
 - [Wikipedia - Hạng (đại số tuyến tính)](https://vi.wikipedia.org/wiki/H%E1%BA%A1ng_(%C4%91%E1%BA%A1i_s%E1%BB%91_tuy%E1%BA%BFn_t%C3%ADnh))
-- [Wikipedia - Gram matrix](https://en.wikipedia.org/wiki/Gram_matrix)
+- [Wikipedia - Ma trận Gram](https://en.wikipedia.org/wiki/Gram_matrix)
+- [Wikipedia - Phương pháp Jacobi](https://en.wikipedia.org/wiki/Jacobi_method)
 - [TU Delft - Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html)
 
 ## Nguồn ảnh mẫu
