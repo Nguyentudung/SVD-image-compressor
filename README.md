@@ -76,6 +76,40 @@ Với ma trận $A$ gốc kích thước $m \times n$, khi tính ma trận Gram:
 
 [phương pháp lăp Jacobi](https://en.wikipedia.org/wiki/Jacobi_method)
 
+**Phương pháp lặp Jacobi**:
+
+- Tìm phần tử ngoài đường chéo có giá trị tuyệt đối lớn nhất $a_{pq}$.
+- Tính các tham số quay:
+
+$$
+\tau = \frac{a_{qq}-a_{pp}}{2a_{pq}}
+$$
+
+$$
+t = \frac{\operatorname{sign}(\tau)}
+{|\tau|+\sqrt{1+\tau^2}}
+$$
+
+$$
+c = \frac{1}{\sqrt{1+t^2}}, \quad s=tc
+$$
+
+- Tạo ma trận quay Jacobi $J$ và thực hiện phép biến đổi:
+
+$$
+G_{k+1}=J^TG_kJ
+$$
+
+- Cập nhật ma trận vector riêng:
+
+$$
+V_{k+1}=V_kJ
+$$
+
+- Lặp lại cho đến khi các phần tử ngoài đường chéo nhỏ hơn sai số cho phép $\varepsilon$.
+
+Khi hội tụ, ma trận Gram trở thành ma trận đường chéo, các phần tử trên đường chéo là trị riêng và các cột của $V$ là các vector riêng tương ứng.
+
 ## Tài liệu tham khảo
 
 - https://machinelearningcoban.com/2017/06/07/svd/
