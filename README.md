@@ -112,7 +112,7 @@ Khi hội tụ, ma trận Gram trở thành ma trận đường chéo, các ph�
 
 ## Tài liệu tham khảo
 
-- https://machinelearningcoban.com/2017/06/07/svd/
+- [Machine learning cơ bản - SVD](https://machinelearningcoban.com/2017/06/07/svd/)
 - [Wikipedia - Hạng (đại số tuyến tính)](https://vi.wikipedia.org/wiki/H%E1%BA%A1ng_(%C4%91%E1%BA%A1i_s%E1%BB%91_tuy%E1%BA%BFn_t%C3%ADnh))
 - [Wikipedia - Ma trận Gram](https://en.wikipedia.org/wiki/Gram_matrix)
 - [Wikipedia - Phương pháp Jacobi](https://en.wikipedia.org/wiki/Jacobi_method)
@@ -120,5 +120,5 @@ Khi hội tụ, ma trận Gram trở thành ma trận đường chéo, các ph�
 
 ## Nguồn ảnh mẫu
 
-- https://machinelearningcoban.com/2017/06/07/svd/
+- [Machine learning cơ bản - SVD](https://machinelearningcoban.com/2017/06/07/svd/)
 - https://www.pexels.com/vi-vn/anh/thanh-ph-m-c-newyork-ki-n-truc-12303603/
